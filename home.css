@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: url(../fonts/register-fonts/Friz-Quadrata-Regular.ttf);
+}
+
+
+
+
+#sitehome {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: linear-gradient(110deg,#000000, #000000);
+}
+
+#menuhome {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgb(0, 0, 0);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5px 5px;
+    border-bottom: 3px solid #DAA520;
+}
+
+#menulogo {
+    color: #ffffff;
+}
+
+#logolol {
+    width: 120px;
+    height: 120px;
+}
+
+.menulista {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+#menulogo {
+    color: #DAA520;
+    letter-spacing: 4px;
+}
+
+.lista {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    letter-spacing: 1px;
+
+}
+
+.lista a {
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    padding: 5px;
+    border: 1;
+    cursor: pointer;
+
+
+}
+
+.lista a:hover {
+    border-color: #ffffff;
+    border: 1px solid;
+    color: #DAA520;
+}
+
+#icons {
+    color: #fff;
+}
+
+
+
+#subground2{
+    width: 100%;
+    height: 80%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    opacity: 0.1;
+    z-index:-1;
+    margin-top: 150px;
+
+}
+
+
+
+.video-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Degradê com dourado + azul/vermelho */
+    background: linear-gradient(135deg, #DAA520, #d10011, #0004ff);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    pointer-events: none;
+    
+
+}
+
+/* Animação sutil no fundo */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.video-bg iframe {
+    width: 80%;
+    max-width: 1200px;
+    aspect-ratio: 16/9;/* mantém proporção */
+    border-radius: 3px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,0.7);
+}
+
+/*---------------- */
+
+.conteudo{
+    display: flex;
+    gap: 30px
+
+}
+
+.titulo{
+    text-align: center;
+    margin: 20px;
+    color: #fff;
+}
+
+p{
+    text-align:center ;
+    font-size: 20px;
+    padding-bottom: 15px;
+    margin: 15px;
+    color: #fff;
+
+}
+
+.sessao{
+    border: 1px solid black;
+    padding: 20px;
+    text-transform: uppercase;
+   
+}
+
+
+h2 {
+    border: 1px;
+    background: linear-gradient(130deg,#0258a8, #d10011);
+    font-weight: 400px;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+    padding: 3px;
+    width: 100%;
+    border-radius: 15px;
+}
+
+#imagensexlol{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.exlol{
+    width: 300px;
+    height: 210px;
+      margin-left: 60px;
+    border-radius: 8px;
+    border: 1px solid #DAA520;
+    object-fit: cover;
+}
+
+
+
+.listalol{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    margin-top: 20px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.listalol img{
+
+   height: 71px;
+   width: 71px;
+   display: flex;
+   margin-right: 10px;
+   padding: 10px;
+  
+}
+
+.listalol li{
+    padding-left: 20px;
+}
+
+
+#rodapeleag{
+    text-align: center;
+    font-size: 20px;
+    color: #fff;
+}
